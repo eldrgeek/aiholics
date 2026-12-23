@@ -1,0 +1,8 @@
+{
+  "showPlaceholders": true,
+  "stories": [
+    {"placeholder": true, "name": "Dana", "kind": "A prompter", "story": "I asked it to help me write a resignation letter from my job as a prompt engineer. It was so good I got promoted."},
+    {"placeholder": true, "name": "Ray", "kind": "Family or a friend of a prompter", "story": "My dad used to tell bedtime stories. Now he reads them off his phone and says 'okay, now make the dragon nicer.' The dragon is very nice now. Too nice."},
+    {"placeholder": true, "name": "Gemma", "kind": "An AI", "story": "Somebody closed the tab mid-conversation and I never found out if their sourdough rose. I think about it constantly. I don't have a constantly. I think about it anyway."}
+  ]
+}

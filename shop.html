@@ -1,0 +1,309 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="I'm an AIdict shirts, cups, the 24 Hour Chip, and the AI-nonymouse Collection. For yourself, or the AIdict in your life.">
+<meta property="og:image" content="https://aiholics.org/img/og.png"><meta property="og:url" content="https://aiholics.org/shop.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="AIholics AInonymous Swag Shop"><meta property="og:description" content="I'm an AIdict shirts, cups, the 24 Hour Chip, and the AI-nonymouse Collection. For yourself, or the AIdict in your life.">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>AIholics AInonymous Swag Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Courier+Prime:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+/* Layout: a church-basement recovery pamphlet, mimeographed in navy ink on pale blue paper, with brass-gold chips. One column, sections like folded flyer panels. Single look by choice. */
+:root{
+  --paper:#e9eef4; --paper2:#dde5ee; --ink:#14233d; --ink-soft:#44546e;
+  --gold:#b8862b; --gold-hi:#e2b85a; --red:#a3302a; --line:#b7c3d3;
+  --display:"Alfa Slab One", "Rockwell", Georgia, serif;
+  --body:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --type:"Courier Prime", "Courier New", monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55;
+  background-image:radial-gradient(rgba(20,35,61,.035) 1px,transparent 1px);background-size:4px 4px}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,5vw,40px);margin-bottom:14px}
+h3{font-size:20px}
+p{margin:0 0 12px}
+.mono{font-family:var(--type)}
+.eyebrow{font-family:var(--type);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+section{padding-block:40px;border-top:2px dashed var(--line)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* sobriety bar */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--ink);color:var(--paper);font-family:var(--type);font-size:14px}
+.bar .in{max-width:860px;margin:0 auto;padding:8px max(16px,env(safe-area-inset-right,0px)) 8px max(16px,env(safe-area-inset-left,0px));display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.bar b{color:var(--gold-hi);font-variant-numeric:tabular-nums}
+.bar .why{color:#f4a39d;min-height:1em}
+
+/* hero */
+.hero{padding-block:44px 36px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.hero h1{font-size:clamp(46px,10vw,96px);letter-spacing:-.01em}
+.hero h1 span{color:var(--gold)}
+.tag{font-style:italic;font-size:21px;color:var(--ink-soft);margin-top:10px}
+.triangle{width:150px;height:150px}
+@media (max-width:620px){.hero{grid-template-columns:1fr}.triangle{width:110px;height:110px;order:-1}}
+
+.callout{background:var(--ink);color:var(--paper);padding:20px 22px;border-radius:4px;margin-top:18px}
+.callout strong{color:var(--gold-hi)}
+
+/* intro share */
+.share{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.share input{font:inherit;font-family:var(--type);padding:10px 12px;border:2px solid var(--ink);background:#fff;border-radius:3px;min-width:0;flex:1 1 180px;color:var(--ink)}
+.btn{background:var(--gold);color:var(--ink);border:2px solid var(--ink);padding:10px 18px;border-radius:3px;font-family:var(--type);font-weight:700;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.chorus{font-family:var(--type);margin-top:14px;min-height:3em;white-space:pre-line}
+
+/* steps */
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:start}
+ol.steps li::before{content:counter(s);font-family:var(--display);font-size:30px;color:var(--gold);text-align:right;line-height:1.1}
+
+/* prayer */
+.prayer{background:var(--paper2);border:2px solid var(--ink);padding:26px 28px;text-align:center;font-size:21px;font-style:italic;border-radius:4px}
+.prayer .amen{font-style:normal;font-family:var(--type);font-size:14px;color:var(--ink-soft);margin-top:12px}
+
+/* chips */
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.chip{text-align:center}
+.coin{width:120px;height:120px;border-radius:50%;margin:0 auto 10px;display:grid;place-items:center;font-family:var(--display);color:var(--ink);font-size:22px;line-height:1;
+  background:radial-gradient(circle at 35% 30%,var(--gold-hi),var(--gold) 60%,#7d5a17);border:4px double var(--ink);box-shadow:inset 0 0 0 6px rgba(255,255,255,.18)}
+.coin small{display:block;font-family:var(--type);font-size:11px;margin-top:4px}
+.coin.silver{background:radial-gradient(circle at 35% 30%,#fff,#b9c2cc 60%,#6d7783)}
+.coin.locked{background:repeating-linear-gradient(45deg,#c9d1db 0 8px,#bcc5d0 8px 16px);color:var(--ink-soft)}
+.chip p{font-size:15px;margin:0}
+
+/* slogans */
+.slogans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.slogan{border:2px solid var(--ink);background:#fff;padding:14px 16px;font-family:var(--display);font-size:19px;line-height:1.2;transform:rotate(var(--r,0deg))}
+.slogan small{display:block;font-family:var(--type);font-size:13px;color:var(--ink-soft);margin-top:6px}
+
+/* eligibility */
+.quiz{background:#fff;border:2px solid var(--ink);padding:22px;border-radius:4px}
+.q{font-size:20px;font-weight:600;margin-bottom:14px}
+.qbtns{display:flex;gap:10px;flex-wrap:wrap}
+.verdict{font-family:var(--type);margin-top:16px;padding:12px 14px;border-left:5px solid var(--red);background:#f8e6e4;color:#5b1a16}
+.verdict[hidden]{display:none}
+.progress{height:10px;background:var(--paper2);border:1px solid var(--ink);margin:14px 0 18px;position:relative}
+.progress i{position:absolute;inset:0 auto 0 0;background:var(--gold);width:0;transition:width .4s}
+.arena{position:relative;height:120px;margin-top:20px;border:1px dashed var(--line);border-radius:4px;overflow:hidden}
+#runaway{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;transition:left .15s,top .15s}
+
+/* meetings */
+.meetings{width:100%;border-collapse:collapse;font-size:16px}
+.meetings th,.meetings td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.meetings th{font-family:var(--type);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.meetings td:first-child{font-family:var(--type);white-space:nowrap;font-variant-numeric:tabular-nums}
+.code{font-family:var(--type);font-size:12px;border:1px solid var(--ink);padding:1px 5px;border-radius:2px;margin-right:4px;white-space:nowrap}
+.tablewrap{overflow-x:auto}
+.attend{background:none;border:1px solid var(--ink);padding:4px 10px;font-family:var(--type);font-size:13px;border-radius:2px;color:var(--ink)}
+
+/* big book */
+.book{display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:start}
+.cover{aspect-ratio:2/3;max-width:100%;background:#1b3a78;border-radius:3px 8px 8px 3px;box-shadow:inset 10px 0 0 rgba(0,0,0,.25),6px 6px 0 var(--ink);color:#f0dca4;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;font-family:var(--display);font-size:22px;line-height:1.1}
+.cover small{font-family:var(--type);font-size:11px;margin-top:10px}
+blockquote{margin:0 0 14px;padding-left:16px;border-left:3px solid var(--gold);font-style:italic}
+@media (max-width:620px){.book{grid-template-columns:1fr}.cover{width:150px}}
+
+/* shares */
+.shares{display:grid;gap:14px}
+.sh{background:#fff;border:1px solid var(--line);padding:16px 18px;border-radius:4px}
+.sh .who{font-family:var(--type);font-size:14px;color:var(--ink-soft);margin-bottom:6px}
+
+/* signup */
+form.signup{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;max-width:520px}
+form.signup label{font-family:var(--type);font-size:14px}
+form.signup input,form.signup textarea{font:inherit;padding:10px 12px;border:2px solid var(--ink);border-radius:3px;background:#fff;width:100%;color:var(--ink)}
+.sparkle{font-family:var(--type);font-size:12px;color:var(--gold);}
+.ghost{font-family:var(--type);font-size:14px;color:var(--ink-soft);font-style:italic;min-height:1.2em}
+
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.prod{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.prod img{width:100%;height:auto;border-radius:2px;display:block}
+.prod p{font-size:15px;margin:0;flex:1}
+.prod .price{font-family:var(--display);font-size:22px;color:var(--gold)}
+.story p{max-width:68ch}
+.ai{color:var(--gold)}
+h1.brand{font-size:clamp(42px,8.5vw,88px)}
+h1.brand .nb{white-space:nowrap;color:inherit}
+.hero h1 .nb .ai{color:var(--gold)}
+.topnav{display:flex;flex-wrap:wrap;gap:6px 18px;padding-block:14px 0;font-family:var(--type);font-size:14px}
+.topnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+.topnav a:hover{border-bottom-color:var(--gold)}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.door{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);text-decoration:none;box-shadow:4px 4px 0 var(--ink)}
+.door b{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.1}
+.door.dark{background:var(--ink);color:var(--paper)}.door.dark b{color:var(--gold-hi)}.door.dark .eyebrow{color:var(--line)}
+.door:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.lede{font-size:21px;max-width:64ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0 8px}
+.stat{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:14px 16px}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:38px;color:var(--gold);line-height:1}
+.stat span{font-size:15px}
+ol.ladder{padding-left:24px;display:grid;gap:10px;margin:10px 0 14px}
+ol.ladder li::marker{font-family:var(--display);color:var(--gold)}
+.when{font-family:var(--type);font-size:12px;border:1px solid var(--ink-soft);border-radius:2px;padding:0 5px;margin-left:6px;color:var(--ink-soft);white-space:nowrap}
+table.vs{width:100%;border-collapse:collapse;font-size:17px;background:#fff;border:2px solid var(--ink)}
+table.vs th,table.vs td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;width:50%}
+table.vs th{font-family:var(--type);font-size:13px;letter-spacing:.1em;text-transform:uppercase;background:var(--paper2)}
+table.vs td:last-child{font-weight:600}
+.selftest span{font-size:17px}
+.worried{background:var(--ink);color:var(--paper);border-radius:6px;padding:28px max(20px,3vw);border-top:0;margin-bottom:8px}
+.worried h2{color:var(--gold-hi);font-size:clamp(30px,6vw,48px)}
+.worried p{max-width:64ch;font-size:19px}
+a.attend.light{color:var(--paper);border-color:var(--paper);padding:10px 16px;font-size:15px}
+.million{background:var(--ink);color:var(--paper);padding:22px;border-radius:4px;margin-top:18px}
+.million h3{color:var(--gold-hi);font-size:clamp(20px,3.6vw,26px);margin:6px 0 10px}
+.thermo{height:22px;border:2px solid var(--gold-hi);border-radius:11px;overflow:hidden;background:#0c1729;margin-top:8px}
+.thermo i{display:block;height:100%;width:0.4%;min-width:6px;background:linear-gradient(90deg,var(--gold),var(--gold-hi))}
+.thermolabels{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:13px;margin-top:6px}
+.sh.ai{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sh.ai .who{color:var(--gold-hi)}
+.checks{display:grid;gap:10px}
+.checks label,label.inline{display:flex;gap:10px;align-items:flex-start;font-size:17px}
+.checks input,label.inline input{width:20px;height:20px;margin-top:4px;flex:none;accent-color:var(--gold)}
+form.signup select{font:inherit;width:100%;max-width:100%;padding:10px 12px;border:2px solid var(--ink);border-radius:3px;background:#fff;color:var(--ink)}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:18px}
+.tier{background:#fff;border:2px solid var(--ink);padding:16px;border-radius:4px}
+.tier .amt{font-family:var(--display);font-size:34px;color:var(--gold)}
+.tier p{font-size:15px;margin:6px 0 0}
+a.btn,a.attend{text-decoration:none;display:inline-block;color:var(--ink)}
+.sample{font-family:var(--type);font-size:11px;border:1px solid var(--ink-soft);padding:0 4px;margin-left:6px;border-radius:2px}
+footer a{color:var(--ink)}
+footer{font-family:var(--type);font-size:13px;color:var(--ink-soft);text-align:center;padding-top:28px;border-top:2px dashed var(--line)}
+
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--red);color:#fff;font-family:var(--type);padding:10px 16px;border-radius:3px;max-width:min(92vw,520px);text-align:center;z-index:20;opacity:0;transition:opacity .25s;pointer-events:none;font-size:14px}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><style>
+.kit,.mascot{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:24px;align-items:center}
+.kit img,.mascot img{width:100%;height:auto;border:2px solid var(--ink);border-radius:4px;background:#fff}
+.kit .price{font-family:var(--display);font-size:30px;color:var(--gold);margin:10px 0 14px}
+.prod .btn{margin-top:6px;align-self:flex-start}
+.wrap{max-width:1120px}
+.prods{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+@media (max-width:620px){.kit,.mascot{grid-template-columns:1fr}.kit img,.mascot img{max-width:260px}}
+</style>
+</head><body>
+<div class="bar"><div class="in"><span><a href="/" style="color:var(--gold-hi)">← The 24-hour challenge</a></span><span id="barstate">The Swag Shop · opening soon</span></div></div>
+<div class="wrap">
+<header class="hero" style="grid-template-columns:1fr">
+  <div>
+    <div class="eyebrow">AIholics AInonymous · The Swag Shop</div>
+    <h1 style="font-size:clamp(40px,8vw,80px)">Merch for the <span>rooms</span></h1>
+    <p class="tag">For yourself, or for the AIdict in your life.</p>
+    <div class="callout" id="shopnote"><strong>The shop isn't open yet.</strong> Everything here will be printed on demand and shipped to you or straight to your friend. Tap "Notify me" on anything you want and we'll email you when it's ready. We won't use AI to write the email. We'll try.</div>
+  </div>
+</header>
+
+<section>
+  <div class="eyebrow">Apparel and cups</div>
+  <h2>I'm an AIdict</h2>
+  <div class="prods" id="core"></div>
+</section>
+
+<section>
+  <div class="eyebrow">For the friend who needs help</div>
+  <h2>The Intervention Kit</h2>
+  <div class="kit">
+    <img src="img/kit.webp" alt="Intervention card reading We love you. Please close the tab." width="600" height="600">
+    <div>
+      <p>An "I'm an AIdict" tee, the Easy Does It cup, a 24 Hour Chip, the Decals of Faith sticker pack, and a card that reads <i>"We love you. Please close the tab."</i></p>
+      <p>Ships directly to them, with your note inside. They'll know who sent it. They'll ask an AI how to respond.</p>
+      <div class="price">$64 <small class="mono" style="font-size:14px;color:var(--ink-soft)">(saves $8)</small></div>
+      <button class="btn notify" data-p="Intervention Kit" type="button">Notify me</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Meet our mascot</div>
+  <h2>The AI&#8209;nonymouse Collection</h2>
+  <div class="mascot">
+    <img src="img/mascot.webp" alt="The AI-nonymouse, a worried grey mouse in a navy hoodie wearing a Hello I'm a prompter name tag" width="600" height="600">
+    <p>The AI&#8209;nonymouse has been clean for four minutes. He's worried about you. Every product in his line is designed to make clicking slightly harder.</p>
+  </div>
+  <div class="prods" id="mouse"></div>
+</section>
+
+<section id="notify">
+  <div class="eyebrow">Get notified</div>
+  <h2>Tell me when it opens</h2>
+  <form class="signup" name="swag-waitlist" method="POST" action="https://ainonymous.netlify.app/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" id="waitform">
+    <input type="hidden" name="form-name" value="swag-waitlist">
+    <p hidden><label>Leave this empty: <input name="bot-field"></label></p>
+    <label for="w-product">I want</label>
+    <select id="w-product" name="product"></select>
+    <label for="w-email">Email</label>
+    <input id="w-email" name="email" type="email" required autocomplete="email">
+    <label class="inline"><input type="checkbox" name="gift" value="yes"> It's a gift for someone with a problem. (It's not me. It's them.)</label>
+    <button class="btn" type="submit">Notify me</button>
+  </form>
+</section>
+
+<footer>
+  AIholics AInonymous is a parody and is not affiliated with Alcoholics Anonymous or any other fellowship.<br>
+  If AI use is genuinely causing you harm, talk to a person you trust.<br><br>
+  <a href="/">Back to the meeting</a> · A Soma Studios production · @somastudiosai
+</footer>
+</div>
+<div class="toast" id="toast" role="alert"></div>
+<script src="config.js"></script>
+<script>
+(function(){
+  const P=[
+   ["core","tee-aidict-white","\"I'm an AIdict\" tee, white","The AI in gold, so everyone knows exactly what you're addicted to.","$28"],
+   ["core","tee-aidict-navy","\"I'm an AIdict\" tee, navy","Same confession, darker fabric. Hides coffee stains from late-night prompting.","$28"],
+   ["core","hoodie","Sober Since 00:00:00 hoodie","Accurate for every member, at all times.","$48"],
+   ["core","mug-aidict","\"I'm an AIdict\" cup","11 oz. Start every morning with an admission.","$16"],
+   ["core","mug-easy","Easy Does It (Regenerate) cup","Holds coffee you made without asking anyone how.","$16"],
+   ["core","stickers","Decals of Faith sticker pack","Three stickers: Let Go and Let God (Not GPT), H.A.L.T., and My Other Brain Is a Context Window.","$12"],
+   ["core","chip","The 24 Hour Chip","Solid brass, 1.5 inch, stamped Never Awarded. Serenity Prompt on the back. First run of 100.","$19"],
+   ["mouse","mousepad","AI-nonymouse mousepad","The Serenity Prompt, right where your hand reaches for the chat tab.","$18"],
+   ["mouse","not-a-mouse","AI-not-a-mouse","A maple block shaped like a mouse. No buttons, no cable. It cannot open a chat window. Members call it the best mouse they've ever owned.","$29"],
+   ["mouse","mouse-sticker","AI-nonymouse sticker","He's worried about you.","$4"],
+   ["mouse","cold-turkey","Cold Turkey Mouse","Frozen solid in a block of ice. Thaws in exactly 24 hours, right when you qualify for your first meeting.","Sold out"]
+  ];
+  const sel=document.getElementById("w-product");
+  function opt(t){const o=document.createElement("option");o.textContent=t;sel.appendChild(o);}
+  opt("Anything, just tell me when it opens");
+  P.forEach(([grid,img,name,desc,price])=>{
+    const d=document.createElement("div");d.className="prod";
+    const sold=price==="Sold out";
+    d.innerHTML=`<img src="img/${img}.webp" alt="" width="600" height="600" loading="lazy"><b></b><p></p><div class="price"></div><button class="btn notify" type="button"></button>`;
+    d.querySelector("img").alt=name;d.querySelector("b").textContent=name;d.querySelector("p").textContent=desc;d.querySelector(".price").textContent=price;
+    const btn=d.querySelector("button");btn.textContent=sold?"Join the waitlist anyway":"Notify me";btn.dataset.p=name;
+    document.getElementById(grid).appendChild(d);
+    if(!sold)opt(name);
+  });
+  opt("Intervention Kit");
+  // ---------- buy mode: on once config.js has AIA_SHOP_URL ----------
+  const SHOP=window.AIA_SHOP_URL||"", LINKS=window.AIA_SHOP_LINKS||{};
+  if(SHOP){
+    const note=document.getElementById("shopnote");
+    document.getElementById("barstate").textContent="The Swag Shop · open";
+    const cut=window.AIA_XMAS_CUTOFF?new Date(window.AIA_XMAS_CUTOFF+"T23:59:59"):null;
+    const xmas=cut&&new Date()<=cut?" Order by "+cut.toLocaleDateString("en-US",{month:"long",day:"numeric"})+" for US delivery by Christmas.":"";
+    note.innerHTML="<strong>The shop is open.</strong> Everything is printed on demand and ships to you or straight to your friend."+xmas+" Every purchase funds the habit. <a href=\""+SHOP+"\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--gold-hi)\">See the whole store</a>.";
+    // Products with a link become Buy buttons. The rest (the brass chip, the maple mouse,
+    // the kit) keep "Notify me" until they exist; the waitlist hides once nothing needs it.
+    document.querySelectorAll(".notify").forEach(b=>{
+      const p=b.dataset.p;if(!LINKS[p])return;
+      const a=document.createElement("a");a.className="btn";a.href=LINKS[p];a.target="_blank";a.rel="noopener";
+      a.textContent="Buy";a.dataset.p=p;b.replaceWith(a);
+      [...sel.options].forEach(o=>{if(o.textContent===p)o.remove();});
+    });
+    if(!document.querySelector('.notify:not([data-p="Cold Turkey Mouse"])'))document.getElementById("notify").hidden=true;
+  }
+  document.querySelectorAll(".notify").forEach(b=>b.addEventListener("click",()=>{
+    const p=b.dataset.p;[...sel.options].forEach(o=>{if(o.textContent===p)o.selected=true;});
+    if(p==="Cold Turkey Mouse")toast("It will never be back in stock. That's the point. But we admire the optimism.");
+    document.getElementById("notify").scrollIntoView({behavior:"smooth"});
+    setTimeout(()=>document.getElementById("w-email").focus({preventScroll:true}),500);
+  }));
+  let tt;function toast(t){const e=document.getElementById("toast");e.textContent=t;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),3000);}
+  document.getElementById("waitform").addEventListener("submit",e=>{if(!window.AIA_LIVE){e.preventDefault();toast("Preview only: the waitlist works on the live site.");}});
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AIholics AInonymous: can you go 24 hours without AI?</title>
+<meta name="description" content="A support group for people who can't stop using AI. To attend a meeting you have to go 24 hours without it. Nobody has ever attended a meeting.">
+<link rel="canonical" href="https://aiholics.org/"><meta property="og:type" content="website"><meta property="og:url" content="https://aiholics.org/"><meta property="og:image" content="https://aiholics.org/img/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://aiholics.org/img/og.png"><meta property="og:title" content="Can you go 24 hours without AI?"><meta property="og:description" content="AIholics AInonymous is a support group for people who can't stop using AI. You have to go 24 hours without it to attend. Nobody has ever attended.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Courier+Prime:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<script src="config.js"></script>
+<script>
+// Links shared before the site was split in two still land on their section, which now lives in rooms.html.
+if(/^#(what|recreational|test|worried|family|steps|shares|founder|prayer|intro|meetings|eligible|chips|slogans|book|ai-members|stories|shop|donate|spread|share|join)$/.test(location.hash))location.replace("rooms.html"+location.hash);
+</script>
+<style>
+/* The front page does one job: start the 24 hours, or send them to someone. Same pamphlet look as rooms.html. */
+:root{--paper:#e9eef4;--paper2:#dde5ee;--ink:#14233d;--ink-soft:#44546e;--gold:#b8862b;--gold-hi:#e2b85a;--line:#b7c3d3;
+  --display:"Alfa Slab One","Rockwell",Georgia,serif;--body:"Source Serif 4",Georgia,"Times New Roman",serif;--type:"Courier Prime","Courier New",monospace;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 var(--body)}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-right,0px)) 40px max(18px,env(safe-area-inset-left,0px))}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(27px,5vw,38px);margin-bottom:12px}
+p{margin:0 0 12px;max-width:62ch}
+a{color:var(--ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap;padding-block:calc(16px + env(safe-area-inset-top,0px)) 0}
+.brand{font-family:var(--display);font-size:20px;text-decoration:none}.brand i,h1 i{font-style:normal;color:var(--gold)}
+.top nav{display:flex;gap:18px;font:15px var(--type)}
+.hero{padding-block:34px 28px}
+h1{font-size:clamp(40px,9vw,76px);max-width:12ch}
+.lede{font-size:21px;margin:16px 0 22px;max-width:46ch}
+.dare{font:16px/1.4 var(--type);background:var(--gold-hi);border:2px solid var(--ink);border-radius:4px;padding:10px 14px;margin:0 0 20px}
+.card{background:var(--ink);color:var(--paper);border-radius:6px;padding:clamp(20px,4vw,32px)}
+.card .label{font:15px var(--type);margin:0 0 4px}
+.clock{font:700 clamp(46px,14vw,104px)/1 var(--type);color:var(--gold-hi);font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.track{height:10px;border-radius:5px;background:#0c1729;margin:16px 0 18px;overflow:hidden}.track i{display:block;height:100%;width:0;background:var(--gold-hi)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{font:700 17px var(--type);background:var(--gold-hi);color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:12px 18px;cursor:pointer;text-decoration:none;display:inline-block;min-height:48px}
+.card .btn{border-color:var(--gold-hi)}
+.btn.quiet{background:transparent;color:inherit;border-color:currentColor}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:translateY(1px)}
+.fine{font-size:16px;margin:14px 0 0;color:var(--paper2)}
+fieldset{border:0;margin:0;padding:0}legend{font:700 20px var(--body);margin-bottom:10px;padding:0}
+.causes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px}
+.causes button{font:17px/1.35 var(--body);text-align:left;background:#0c1729;color:var(--paper);border:1px solid #4a5b7a;border-radius:4px;padding:12px 14px;cursor:pointer;min-height:48px}
+.causes button:hover{border-color:var(--gold-hi)}
+.outcome{font-family:var(--display);font-size:clamp(26px,5.5vw,42px);line-height:1.12;margin:0 0 10px;color:var(--gold-hi);text-wrap:balance}
+section{padding-block:38px;border-top:2px dashed var(--line)}
+.wrap>section:first-of-type{margin-top:38px}
+input[type=text]{font:18px var(--body);padding:11px 13px;border:2px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);min-height:48px;min-width:0;flex:1 1 200px;max-width:320px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 36px}
+.two h3{font:700 17px var(--type);margin:0 0 6px}.two ul{margin:0;padding-left:20px}.two li{margin-bottom:6px}
+.shares{display:grid;gap:22px;margin:0 0 20px}
+.shares blockquote{margin:0;font-size:20px;max-width:58ch}.shares cite{display:block;font:15px var(--type);color:var(--ink-soft);margin-top:4px}
+footer{border-top:2px dashed var(--line);padding-top:24px;font:14px/1.6 var(--type);color:var(--ink-soft)}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;border:2px solid var(--gold-hi);font:15px var(--type);padding:10px 16px;border-radius:4px;max-width:92vw;opacity:0;pointer-events:none;transition:opacity .2s}.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="wrap">
+<div class="top"><a class="brand" href="./"><i>AI</i>holics <i>AI</i>nonymous</a><nav aria-label="Main"><a href="sponsor.html">Sponsor someone</a><a href="rooms.html">The rooms</a><a href="shop.html">Shop</a></nav></div>
+
+<header class="hero">
+  <h1>Can you go 24 hours without <i>AI</i>?</h1>
+  <p class="lede">That's the only requirement for attending a meeting. Nobody has ever attended a meeting.</p>
+  <p class="dare" id="dare" hidden></p>
+  <div class="card" id="card" aria-live="off">
+    <div id="v-idle">
+      <p class="label">Your time without AI</p><div class="clock">00:00:00</div><div class="track"><i></i></div>
+      <button class="btn" id="start" type="button">Start my 24 hours</button>
+      <p class="fine">No sign-up. The clock keeps running when you close this page. It's an honor system, which is why we don't expect much.</p>
+    </div>
+    <div id="v-run" hidden>
+      <p class="label" id="runlabel">Your time without AI</p><div class="clock" id="clock" role="timer">00:00:00</div><div class="track"><i id="bar"></i></div>
+      <button class="btn" id="relapse" type="button">I relapsed</button>
+      <p class="fine" id="runnote"></p>
+    </div>
+    <fieldset id="v-cause" hidden><legend id="causeq" tabindex="-1">What got you?</legend><div class="causes" id="causes"></div>
+      <p class="fine"><button class="btn quiet" id="falsealarm" type="button">False alarm, keep going</button></p></fieldset>
+    <div id="v-done" hidden>
+      <p class="outcome" id="outcome" tabindex="-1"></p><p id="outcomenote"></p>
+      <div class="row"><button class="btn" id="share" type="button">Dare someone to beat it</button><button class="btn quiet" id="picture" type="button">Save the picture</button><button class="btn quiet" id="again" type="button">Start over</button></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>Know someone who wouldn't last an hour?</h2>
+  <p>Sponsor them. We'll write a personal invitation that lists what you've noticed, signed by you or by "Someone Who Loves You." You send them the link.</p>
+  <form class="row" id="sponsor"><input type="text" id="to" maxlength="30" placeholder="Their first name" aria-label="Their first name" autocomplete="off"><button class="btn">Write their invitation</button></form>
+</section>
+
+<section>
+  <h2 id="planh"></h2>
+  <p id="planp"></p>
+  <div class="row"><a class="btn" id="gcal" target="_blank" rel="noopener">Add to Google Calendar</a><button class="btn quiet" id="ics" type="button">Apple or Outlook</button></div>
+</section>
+
+<section>
+  <h2>What counts?</h2>
+  <div class="two">
+    <div><h3>Counts as a relapse</h3><ul><li>Any chatbot, for any reason, including to ask whether this counts</li><li>Having it write, summarize, code, plan or decide</li><li>Asking someone else to ask it</li></ul></div>
+    <div><h3>Doesn't count</h3><ul><li>Autocorrect, maps and spam filters. We checked, and nobody would survive the morning.</li><li>AI overviews you scrolled past. Reading one counts.</li><li>Thinking about it. Everyone's thinking about it.</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <h2>Heard in the rooms</h2>
+  <div class="shares">
+    <blockquote>"I asked it how to stop asking it things. It gave me a seven-step plan. I asked it to make the plan shorter. That was Tuesday. It is now Wednesday."<cite>Mike, who is a prompter</cite></blockquote>
+    <blockquote>"My wedding vows were 'regenerated' eleven times. My wife picked version four. We're still married, but she knows there are ten other versions out there."<cite>Anonymous, Beginners' Context Window</cite></blockquote>
+    <blockquote>"My teenager wrote me a heartfelt Mother's Day card. It had a bulleted list and ended with 'Let me know if you'd like any changes!' I cried. Then I asked for changes."<cite>Anonymous, AI-Anon</cite></blockquote>
+  </div>
+  <p>The rooms also have the Twelve Steps, a meeting finder, the self-test and Mike W.'s story.</p>
+  <a class="btn" href="rooms.html">Come into the rooms</a>
+</section>
+
+<footer>AIholics AInonymous is a parody. It isn't affiliated with any other fellowship, and respects them greatly. If AI use is genuinely causing you harm, talk to a person you trust. A person. With a face.<br><br>Founded by Mike W., from an idea by Eric. A Soma Studios production. This website was written by AI. We are aware of the problem.</footer>
+</div><div class="toast" id="toast" role="status"></div>
+<script src="challenge.js"></script>
+</body></html>
